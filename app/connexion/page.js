@@ -1,17 +1,21 @@
+
 import Link from "next/link";
 import Logo from "../../components/Logo";
 
 export default function Connexion() {
   return (
     <main className="auth-page">
-      <Link href="/" className="back">← Accueil</Link>
+      <Link href="/" className="back">
+        ← Accueil
+      </Link>
+
       <Logo />
 
       <section className="auth-card">
         <h1>Connexion</h1>
         <p>Accédez à votre messagerie BD Actu.</p>
 
-        <form action="#" onSubmit={undefined}>
+        <form>
           <label>Adresse e-mail</label>
           <input
             type="email"
